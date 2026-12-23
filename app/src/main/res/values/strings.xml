@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Magic Screen</string>
+
+    <string name="state_starting">Starting Bluetooth HID…</string>
+    <string name="state_ready">Not connected</string>
+    <string name="state_connecting">Connecting to %1$s…</string>
+    <string name="state_off">Bluetooth is off</string>
+    <string name="state_unsupported">Could not register as a trackpad. Close other Bluetooth remote apps and try again.</string>
+    <string name="state_permission">Needs the “Nearby devices” permission to connect to your other device.</string>
+
+    <string name="pair">Pair a new device</string>
+    <string name="pair_hint">On the other device: open its Bluetooth settings and choose this phone.</string>
+    <string name="devices">Devices</string>
+    <string name="reconnect">Reconnect</string>
+    <string name="reconnect_hint">Pointer not smooth after switching? Tap Reconnect.</string>
+    <string name="pair_switch_hint">Pairing a new device disconnects this one. It stays in the list.</string>
+    <string name="pair_what">What do you want to pair?</string>
+    <string name="pair_again_hint">Paired with it before? Forget it on both sides first, in the Bluetooth settings of each.</string>
+    <string name="again_title">Pair %1$s again</string>
+    <string name="again_why">If two fingers scroll in jumps, or it hangs up at once, it remembers this phone as something else. Pair it again.</string>
+    <string name="again_ready">1. Tap here first and allow it</string>
+    <string name="again_forget">2. On %1$s, open Bluetooth and forget this phone</string>
+    <string name="again_choose">3. Choose this phone there again</string>
+    <string name="not_now">Not now</string>
+    <string name="only_for">Only for %1$s</string>
+    <string name="for_all">For all devices</string>
+    <string name="retry">Try again</string>
+    <string name="turn_on">Turn on Bluetooth</string>
+    <string name="allow">Allow</string>
+    <string name="paired">Paired</string>
+    <string name="paired_none">No devices yet</string>
+
+    <string name="settings">Settings</string>
+    <string name="done">Done</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="scroll_direction">Scroll direction</string>
+    <string name="scroll_natural">Natural</string>
+    <string name="scroll_reversed">Reversed</string>
+    <string name="system">System</string>
+    <string name="mac">Mac</string>
+    <string name="windows">Windows</string>
+    <string name="android">Android</string>
+    <string name="page_swipe">Swipe between pages</string>
+    <string name="page_swipe_hint">Swipe sideways with 2 fingers to go back or forward. Turn this off to scroll sideways instead.</string>
+    <string name="mac_app">Use the Mac app</string>
+    <string name="mac_app_hint">For real pinch zoom and two-finger back/forward. Turn this off if Magic Screen is not running on the Mac: pinching then changes the page size with ⌘+ and ⌘−.</string>
+    <string name="pointer_speed">Pointer speed</string>
+    <string name="scroll_speed">Scroll speed</string>
+    <string name="momentum">Scroll momentum</string>
+    <string name="tap_to_click">Tap to click</string>
+    <string name="dots">Dot brightness</string>
+    <string name="dot_effects">Dot effects</string>
+    <string name="keep_screen_on">Keep screen on</string>
+    <string name="keep_screen_on_hint">After 2 minutes without a touch everything goes black except the round button. Touch to bring it back.</string>
+    <string name="haptics">Haptics</string>
+    <string name="button_side">Button side</string>
+    <string name="left">Left</string>
+    <string name="right">Right</string>
+
+    <string name="quick_keys">Quick keys</string>
+    <string name="key_back">Back</string>
+    <string name="key_copy">Copy</string>
+    <string name="key_paste">Paste</string>
+    <string name="key_cut">Cut</string>
+    <string name="key_undo">Undo</string>
+    <string name="key_redo">Redo</string>
+    <string name="key_select_all">Select all</string>
+    <string name="key_shot_area">Shot area</string>
+    <string name="key_shot_copy">Shot + copy</string>
+    <string name="key_shot_window">Shot window</string>
+    <string name="key_shot_full">Full shot</string>
+    <string name="key_spotlight">Spotlight</string>
+    <string name="key_search">Search</string>
+    <string name="key_switch_app">Switch app</string>
+    <string name="key_esc">Esc</string>
+
+    <string name="gestures">Gestures</string>
+    <string name="gestures_list">Hold the round button + move another finger — drag, select\nHold the button, then slide up — lock; tap it to let go\nTap with 2 fingers — right click\nSwipe with 2 fingers — scroll; sideways — back/forward\nPinch with 2 fingers — zoom\nSwipe up with 3–4 fingers — Mission Control\nSwipe down with 3–4 fingers — App Exposé\nSwipe sideways with 3–4 fingers — switch Space\nPinch with 4–5 fingers — Apps\nSpread 4–5 fingers — show desktop\nTap with 3 fingers — look up</string>
+    <string name="gestures_list_windows">Hold the round button + move another finger — drag, select\nHold the button, then slide up — lock; tap it to let go\nTap with 2 fingers — right click\nSwipe with 2 fingers — scroll; sideways — back/forward\nPinch with 2 fingers — zoom\nSwipe up with 3–4 fingers — Task View\nSwipe down with 3–4 fingers — show desktop\nSwipe sideways with 3–4 fingers — switch desktop\nPinch with 4–5 fingers — Start\nSpread 4–5 fingers — show desktop\nTap with 3 fingers — Search</string>
+    <string name="gestures_list_android">Hold the round button + move another finger — drag, select\nHold the button, then slide up — lock; tap it to let go\nTap with 2 fingers — right click\nSwipe with 2 fingers — swipe, like a finger on the screen\nPinch with 2 fingers — zoom\nSwipe up with 3–4 fingers — recent apps\nSwipe down with 3–4 fingers — Home\nSwipe sideways with 3 fingers — switch app\nPinch or spread 4–5 fingers — Home\nTap with 3 fingers — Back</string>
+
+    <string name="pad_label">Trackpad</string>
+</resources>

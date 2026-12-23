@@ -1,0 +1,7 @@
+Magic Screen
+hid/HidLink.kt and hid/ReportQueue.kt are adapted from "Bluetooth HID",
+Copyright 2026 Florent NOSARI (Apache License 2.0), and were modified.
+https://github.com/nosari20/Bluetooth-HID
+
+assets/fonts/doto.ttf (The Doto Project Authors) and assets/fonts/space_grotesk.ttf
+(The Space Grotesk Project Authors): SIL Open Font License 1.1, see licenses/.
